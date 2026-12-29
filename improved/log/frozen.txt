@@ -1,0 +1,85 @@
+FROZEN NOTE, study 3044, "The U.S. AI Workforce: Understanding the Supply of AI Talent" (Gehlhaus and Mutis, CSET issue brief, January 2021)
+Clock (command date): Tue Dec 29 05:06:58 PST 2026
+Written before any employment value of the 2018 ACS was fetched or computed. Only the code lists (variable dictionaries) were fetched.
+
+MAIN NUMBER
+- 14,024,750 workers in the 54 AI occupations in the United States in 2018 (Figure 5 table, "Total", PDF page 11, page 10 of the brief).
+  The text says "14 million workers ... approximately 9% of all employed workers".
+- Share: 8.9 percent of total employed (same table, "Share of Total Employed"). Judged under the same rule. The level rests on the count; if the
+  count matches and the share misses, the share is reported as a missed side number (precedent 3404).
+- Side numbers (reported, do not set the level): the four category totals of Figure 5 (T1 4,759,090; T2 3,006,580; PT 4,350,740; CT 1,908,340)
+  and the 52 occupation rows of Figure A3. Printed targets live in test/ only.
+
+MATCH RULE (in full)
+Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong variant or
+"no effect", it must round to the printed digits. Both conditions hold together. A number that rounds to the printed one but lies outside the
+4 percent band is a miss.
+Applied here: the count must lie within 4 percent of 14,024,750 AND round to "14 million" (the text prints two digits). The share must lie within
+4 percent of 8.9 AND round to 8.9 (two printed digits).
+
+INPUTS
+- 2018 ACS 1-year Public Use Microdata Sample, person records, United States (50 states and DC, housing units and group quarters), through the
+  Census Bureau API, dataset https://api.census.gov/data/2018/acs/acs1/pums (no key). The same microdata that IPUMS USA redistributes
+  (the brief cites IPUMS USA, which needs a sign-in and is not used). Release: the 2018 1-year PUMS as served by the API on 29 December 2026.
+- Query: weighted tabulation, tabulate=weight(PWGTP) with rows OCCP and columns ESR (all persons; the filter is applied in our code so the
+  answer file can serve the diagnostics too). Exact address recorded in inputs/SOURCES.tsv.
+- Code lists: OCCP and ESR variable dictionaries of the same API dataset, and the 2018 PUMS data dictionary (www2.census.gov).
+
+UNIVERSE, WEIGHT, DENOMINATOR (choices the brief leaves open)
+- Universe: employed persons, ESR in {1,2,4,5}: civilian employed at work, civilian with a job not at work, armed forces at work, armed forces with
+  a job not at work. ESR is defined only for age 16 and over, so the universe is age 16+. Reason: the brief counts "workers" and "employed"
+  ("Share of Total Employed", "2018 Employment"), and IPUMS's EMPSTAT=1 "Employed", the natural filter for a user of IPUMS USA, includes the
+  armed forces. Armed forces members carry military OCCP codes (9800-9830), so this choice moves the denominator only.
+- Weight: PWGTP, the person weight (the same value as IPUMS PERWT). The brief: "all shares are adjusted using the appropriate survey weights
+  provided by the Census Bureau".
+- Numerator: sum of PWGTP over the universe with OCCP in the 52 matched codes, each code counted once.
+- Denominator of the share: sum of PWGTP over the same universe, all occupations.
+- No age cut beyond ESR's own 16+, no class-of-worker cut, no hours cut (the brief states none; its footnote to Figure 5 says the estimates
+  "intentionally include all people working in AI occupations").
+
+CODE MATCH (inputs/occupation-code-match.tsv, made by code/make_match.py from inputs/occupations-as-printed.tsv)
+- 54 printed titles (Figure A3, typed as printed, with type T1/T2/PT/CT) map to 52 OCCP codes: 46 by the same title, 2 by the same occupation
+  under a reworded title (7010 Computer, Automated Teller, and Office Machine Repairers; 1240 Other Mathematical Science Occupations), 6 by
+  containment in a code the public file aggregates.
+- Mathematicians and Statisticians: inside 1240, as the brief states (Figure A3 note **). 1240 counted once.
+- Four titles lie in public codes that also hold other occupations: Medical Scientists (1650, with life scientists all other), Bioengineers and
+  Biomedical Engineers (1340, with agricultural engineers), Electrical and Electronics Repairers Industrial and Utility (7100, with other
+  electrical equipment repairers), Engineers All Other (1530, Other Engineers). Rule: each is counted as its whole public code, as the brief does
+  for 1240. The brief describes no splitting of a code; it says that three occupations too aggregated in Census codes were left out, and these
+  four were kept. Each title falls in exactly one code and no two listed titles share these four codes.
+- Match rule for titles: case, punctuation and the PUMS group prefix (e.g. "CMM-") ignored.
+
+DIAGNOSTICS PLANNED (after the result, marked as such; none can change the frozen result)
+- civilian employed only (ESR 1,2) in numerator and denominator;
+- all persons with an occupation code in the 52 codes regardless of ESR (the broadest reading of "all people working in AI occupations");
+- each of the 52 code rows against Figure A3, and the four category totals against Figure 5;
+- the four aggregated codes against their printed rows.
+
+TESTS THAT MUST FAIL (planted errors, in test/)
+- unweighted count of records instead of PWGTP sums (wrong weight);
+- no ESR filter (wrong filter);
+- one code dropped from the list (wrong merge);
+- denominator over all persons 16+ instead of the employed (wrong denominator).
+
+WHAT I HAD SEEN OF THE RESULT BEFORE FREEZING
+- The printed numbers of the brief (Figure 5 and Figure A3). No ACS value of any kind for 2018. From general knowledge, US employment in
+  2018 was roughly 155 to 160 million; I did not compute anything from it.
+
+ADDED Tue Dec 29 05:08:15 PST 2026 (after freezing, still before any ACS value was seen)
+- The Census Bureau's "2018 ACS PUMS and 2018 SIPP Public Use Occupation Code List" (copy on the project disk, hash in inputs/SOURCES.tsv) confirms
+  the four containments: 1650 Medical scientists in public 1650 (19-10XX); 1340 Bioengineers and biomedical engineers in public 1340 (17-20XX);
+  1530 Engineers, all other in public 1530 (17-21YY); 7100 Electrical and electronics repairers, industrial and utility in public 7100 (49-209X);
+  and 1210 Mathematicians and 1230 Statisticians in public 1240. The Census codes of the brief's titles equal the public codes. No judgment needed.
+- The Census API now refuses every data query without a key (redirect to missing_key.html, three probes). Keys are not allowed in this build.
+  The route left is the public csv file: https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_pus.zip, 562,224,936 bytes,
+  above the 50 MB line of the brief. Stopped before fetching it. The frozen choices above apply unchanged to that file (same variables).
+
+ADDED Tue Dec 29 08:00:18 PST 2026 (before any ACS value was seen)
+- Source changed by the census project: the Census API of the same 2018 1-year PUMS (https://api.census.gov/data/2018/acs/acs1/pums), with a
+  free key read at run time, not the csv file. Query: tabulate=weight(PWGTP) with rows OCCP and columns ESR (all persons), and the same
+  without weight for record counts. Same variables, same universe, weight and denominator as frozen above. The key is never written to any file.
+
+ADDED AT THE SECOND CHECK, Tue Dec 29 08:09:34 PST 2026 (by the checker, after the result; nothing above is changed)
+- The line "Armed forces members carry military OCCP codes (9800-9830), so this choice moves the denominator only" is not true of the 2018
+  PUMS: armed forces members (ESR 4, 5) also carry civilian codes, and 95,715 of them fall in the 52 codes. The choice moves the numerator too.
+  The frozen choice (ESR 1, 2, 4, 5) is unchanged and the main number does not move.

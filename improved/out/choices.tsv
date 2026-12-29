@@ -1,0 +1,7 @@
+choice	value	place in the paper	note
+survey and year	ACS 2018 1-year PUMS, person records, United States	page 10 ("American Community Survey (ACS) 2018 microdata"); note 8 (IPUMS USA)	same microdata as IPUMS USA, through the Census Bureau API
+universe	employed persons: ESR 1, 2, 4, 5 (civilian and armed forces), age 16+	page 10 ("all employed workers"); Figure 5 ("Share of Total Employed")	not stated; IPUMS EMPSTAT=1 includes the armed forces; diagnostic: civilian only
+weight	PWGTP person weight	page 10 ("survey weights provided by the Census Bureau")	same value as IPUMS PERWT
+denominator	all employed persons, same universe	Figure 5	not stated beyond "total employed"
+occupations	54 printed titles, 52 public OCCP codes	Figure A3, pages 28-30	typed as printed; match in inputs/occupation-code-match.tsv
+aggregated public codes	counted whole (1240, 1340, 1530, 1650, 7100)	Figure A3 note ** for 1240; page 27 on the three left-out occupations	confirmed by the Census Bureau public-use occupation code list

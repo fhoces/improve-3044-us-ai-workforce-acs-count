@@ -1,0 +1,117 @@
+MAIN count	ours 14,024,751.0	printed 14,024,750.0	passed
+MAIN share pct	ours 8.9	printed 8.9	passed
+side T1	ours 4,759,087.0	printed 4,759,090.0	passed
+side T2	ours 3,006,583.0	printed 3,006,580.0	passed
+side PT	ours 4,350,737.0	printed 4,350,740.0	passed
+side CT	ours 1,908,344.0	printed 1,908,340.0	passed
+row 1005 Computer and Information Research Scient	ours 31,088.0	printed 31,090.0	passed
+row 0110 Computer and Information Systems Manager	ours 583,822.0	printed 583,820.0	passed
+row 1400 Computer Hardware Engineers	ours 49,024.0	printed 49,020.0	passed
+row 1106 Computer Network Architects	ours 105,379.0	printed 105,380.0	passed
+row 1108 Computer Occupations, All Other	ours 828,512.0	printed 828,510.0	passed
+row 1010 Computer Programmers	ours 432,218.0	printed 432,220.0	passed
+row 1006 Computer Systems Analysts	ours 545,245.0	printed 545,250.0	passed
+row 1065 Database Administrators and Architects	ours 119,141.0	printed 119,140.0	passed
+row 1007 Information Security Analysts	ours 110,283.0	printed 110,280.0	passed
+row 1430 Industrial Engineers, including Health a	ours 225,221.0	printed 225,220.0	passed
+row 1460 Mechanical Engineers	ours 291,600.0	printed 291,600.0	passed
+row 1650 Medical Scientists	ours 144,999.0	printed 145,000.0	passed
+row 1760 Physical Scientists, All Other	ours 288,317.0	printed 288,320.0	passed
+row 1031 Web Developers	ours 113,049.0	printed 113,050.0	passed
+row 7140 Aircraft Mechanics and Service Technicia	ours 185,806.0	printed 185,810.0	passed
+row 3300 Clinical Laboratory Technologists and Te	ours 338,706.0	printed 338,710.0	passed
+row 7010 Computer, Teller, and Office Machine Rep	ours 151,094.0	printed 151,090.0	passed
+row 5810 Data Entry Keyers	ours 312,220.0	printed 312,220.0	passed
+row 1240 Mathematical Science Occupations, All Ot	ours 163,671.0	printed 163,670.0	passed
+row 1105 Network and Computer Systems Administrat	ours 215,419.0	printed 215,420.0	passed
+row 1220 Operations Research Analysts	ours 153,702.0	printed 153,700.0	passed
+row 1021 Software Developers	ours 1,350,240.0	printed 1,350,240.0	passed
+row 1022 Software Quality Assurance Analysts and 	ours 71,343.0	printed 71,340.0	passed
+row 1320 Aerospace Engineers	ours 133,399.0	printed 133,400.0	passed
+row 0300 Architectural and Engineering Managers	ours 177,198.0	printed 177,200.0	passed
+row 1700 Astronomers and Physicists	ours 10,647.0	printed 10,650.0	passed
+row 1710 Atmospheric and Space Scientists	ours 9,559.0	printed 9,560.0	passed
+row 1340 Bioengineers and Biomedical Engineers	ours 14,681.0	printed 14,680.0	passed
+row 1610 Biological Scientists	ours 83,807.0	printed 83,810.0	passed
+row 1551 Electrical and Electronic Engineering Te	ours 85,070.0	printed 85,070.0	passed
+row 7100 Electrical and Electronics Repairers, In	ours 33,299.0	printed 33,300.0	passed
+row 2634 Graphic Designers	ours 316,449.0	printed 316,450.0	passed
+row 2180 Legal Support Workers, All Other	ours 57,902.0	printed 57,900.0	passed
+row 0710 Management Analysts	ours 907,966.0	printed 907,970.0	passed
+row 0350 Medical and Health Services Managers	ours 730,700.0	printed 730,700.0	passed
+row 0360 Natural Sciences Managers	ours 24,783.0	printed 24,780.0	passed
+row 1555 Other Engineering Technologists and Tech	ours 370,024.0	printed 370,020.0	passed
+row 0705 Project Management Specialists	ours 726,120.0	printed 726,120.0	passed
+row 5920 Statistical Assistants	ours 31,846.0	printed 31,850.0	passed
+row 1032 Web and Digital Interface Designers	ours 78,752.0	printed 78,750.0	passed
+row 0750 Business Operations Specialists, All Oth	ours 348,271.0	printed 348,270.0	passed
+row 0700 Logisticians	ours 155,570.0	printed 155,570.0	passed
+row 1050 Computer Support Specialists	ours 681,151.0	printed 681,150.0	passed
+row 1800 Economists	ours 26,234.0	printed 26,230.0	passed
+row 1410 Electrical and Electronics Engineers	ours 203,513.0	printed 203,510.0	passed
+row 1530 Engineers, All Other	ours 560,690.0	printed 560,690.0	passed
+row 1750 Geoscientists and Hydrologists, Except G	ours 42,518.0	printed 42,520.0	passed
+row 0735 Market Research Analysts and Marketing S	ours 348,981.0	printed 348,980.0	passed
+row 0051 Marketing Managers	ours 530,986.0	printed 530,990.0	passed
+row 0530 Purchasing Agents, Except Wholesale, Ret	ours 284,508.0	printed 284,510.0	passed
+row 0150 Purchasing Managers	ours 202,067.0	printed 202,070.0	passed
+row 4930 Sales Engineers	ours 37,961.0	printed 37,960.0	passed
+complete: number of codes = 52	ours 52.0	printed 52.0	passed
+tight total_count (within 5 of the printed ten)	ours 14,024,751.0	printed 14,024,750.0	passed
+tight T1 (within 5 of the printed ten)	ours 4,759,087.0	printed 4,759,090.0	passed
+tight T2 (within 5 of the printed ten)	ours 3,006,583.0	printed 3,006,580.0	passed
+tight PT (within 5 of the printed ten)	ours 4,350,737.0	printed 4,350,740.0	passed
+tight CT (within 5 of the printed ten)	ours 1,908,344.0	printed 1,908,340.0	passed
+tight row 1005 (within 5 of the printed ten)	ours 31,088.0	printed 31,090.0	passed
+tight row 0110 (within 5 of the printed ten)	ours 583,822.0	printed 583,820.0	passed
+tight row 1400 (within 5 of the printed ten)	ours 49,024.0	printed 49,020.0	passed
+tight row 1106 (within 5 of the printed ten)	ours 105,379.0	printed 105,380.0	passed
+tight row 1108 (within 5 of the printed ten)	ours 828,512.0	printed 828,510.0	passed
+tight row 1010 (within 5 of the printed ten)	ours 432,218.0	printed 432,220.0	passed
+tight row 1006 (within 5 of the printed ten)	ours 545,245.0	printed 545,250.0	passed
+tight row 1065 (within 5 of the printed ten)	ours 119,141.0	printed 119,140.0	passed
+tight row 1007 (within 5 of the printed ten)	ours 110,283.0	printed 110,280.0	passed
+tight row 1430 (within 5 of the printed ten)	ours 225,221.0	printed 225,220.0	passed
+tight row 1460 (within 5 of the printed ten)	ours 291,600.0	printed 291,600.0	passed
+tight row 1650 (within 5 of the printed ten)	ours 144,999.0	printed 145,000.0	passed
+tight row 1760 (within 5 of the printed ten)	ours 288,317.0	printed 288,320.0	passed
+tight row 1031 (within 5 of the printed ten)	ours 113,049.0	printed 113,050.0	passed
+tight row 7140 (within 5 of the printed ten)	ours 185,806.0	printed 185,810.0	passed
+tight row 3300 (within 5 of the printed ten)	ours 338,706.0	printed 338,710.0	passed
+tight row 7010 (within 5 of the printed ten)	ours 151,094.0	printed 151,090.0	passed
+tight row 5810 (within 5 of the printed ten)	ours 312,220.0	printed 312,220.0	passed
+tight row 1240 (within 5 of the printed ten)	ours 163,671.0	printed 163,670.0	passed
+tight row 1105 (within 5 of the printed ten)	ours 215,419.0	printed 215,420.0	passed
+tight row 1220 (within 5 of the printed ten)	ours 153,702.0	printed 153,700.0	passed
+tight row 1021 (within 5 of the printed ten)	ours 1,350,240.0	printed 1,350,240.0	passed
+tight row 1022 (within 5 of the printed ten)	ours 71,343.0	printed 71,340.0	passed
+tight row 1320 (within 5 of the printed ten)	ours 133,399.0	printed 133,400.0	passed
+tight row 0300 (within 5 of the printed ten)	ours 177,198.0	printed 177,200.0	passed
+tight row 1700 (within 5 of the printed ten)	ours 10,647.0	printed 10,650.0	passed
+tight row 1710 (within 5 of the printed ten)	ours 9,559.0	printed 9,560.0	passed
+tight row 1340 (within 5 of the printed ten)	ours 14,681.0	printed 14,680.0	passed
+tight row 1610 (within 5 of the printed ten)	ours 83,807.0	printed 83,810.0	passed
+tight row 1551 (within 5 of the printed ten)	ours 85,070.0	printed 85,070.0	passed
+tight row 7100 (within 5 of the printed ten)	ours 33,299.0	printed 33,300.0	passed
+tight row 2634 (within 5 of the printed ten)	ours 316,449.0	printed 316,450.0	passed
+tight row 2180 (within 5 of the printed ten)	ours 57,902.0	printed 57,900.0	passed
+tight row 0710 (within 5 of the printed ten)	ours 907,966.0	printed 907,970.0	passed
+tight row 0350 (within 5 of the printed ten)	ours 730,700.0	printed 730,700.0	passed
+tight row 0360 (within 5 of the printed ten)	ours 24,783.0	printed 24,780.0	passed
+tight row 1555 (within 5 of the printed ten)	ours 370,024.0	printed 370,020.0	passed
+tight row 0705 (within 5 of the printed ten)	ours 726,120.0	printed 726,120.0	passed
+tight row 5920 (within 5 of the printed ten)	ours 31,846.0	printed 31,850.0	passed
+tight row 1032 (within 5 of the printed ten)	ours 78,752.0	printed 78,750.0	passed
+tight row 0750 (within 5 of the printed ten)	ours 348,271.0	printed 348,270.0	passed
+tight row 0700 (within 5 of the printed ten)	ours 155,570.0	printed 155,570.0	passed
+tight row 1050 (within 5 of the printed ten)	ours 681,151.0	printed 681,150.0	passed
+tight row 1800 (within 5 of the printed ten)	ours 26,234.0	printed 26,230.0	passed
+tight row 1410 (within 5 of the printed ten)	ours 203,513.0	printed 203,510.0	passed
+tight row 1530 (within 5 of the printed ten)	ours 560,690.0	printed 560,690.0	passed
+tight row 1750 (within 5 of the printed ten)	ours 42,518.0	printed 42,520.0	passed
+tight row 0735 (within 5 of the printed ten)	ours 348,981.0	printed 348,980.0	passed
+tight row 0051 (within 5 of the printed ten)	ours 530,986.0	printed 530,990.0	passed
+tight row 0530 (within 5 of the printed ten)	ours 284,508.0	printed 284,510.0	passed
+tight row 0150 (within 5 of the printed ten)	ours 202,067.0	printed 202,070.0	passed
+tight row 4930 (within 5 of the printed ten)	ours 37,961.0	printed 37,960.0	passed
+employed code rows add up to the denominator	ours 157,964,150.0	printed 157,964,150.0	passed

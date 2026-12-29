@@ -1,0 +1,55 @@
+printed_title	type	occp_2018	pums_label	match	note
+Computer and Information Research Scientists	T1	1005	CMM-Computer And Information Research Scientists	exact	same title
+Computer and Information Systems Managers	T1	0110	MGR-Computer And Information Systems Managers	exact	same title
+Computer Hardware Engineers	T1	1400	ENG-Computer Hardware Engineers	exact	same title
+Computer Network Architects	T1	1106	CMM-Computer Network Architects	exact	same title
+Computer Occupations, All Other	T1	1108	CMM-Computer Occupations, All Other	exact	same title
+Computer Programmers	T1	1010	CMM-Computer Programmers	exact	same title
+Computer Systems Analysts	T1	1006	CMM-Computer Systems Analysts	exact	same title
+Database Administrators and Architects	T1	1065	CMM-Database Administrators and Architects	exact	same title
+Information Security Analysts	T1	1007	CMM-Information Security Analysts	exact	same title
+Industrial Engineers, including Health and Safety	T2	1430	ENG-Industrial Engineers, Including Health And Safety	exact	same title
+Mechanical Engineers	T2	1460	ENG-Mechanical Engineers	exact	same title
+Medical Scientists	T2	1650	SCI-Other Life Scientists	contained	PUMS 2018 aggregates SOC 19-1042 Medical Scientists with Life Scientists All Other (SOCP 1910XX, whose label names Medical Scientists)
+Physical Scientists, All Other	T2	1760	SCI-Physical Scientists, All Other	exact	same title
+Web Developers	T2	1031	CMM-Web Developers	exact	same title
+Aircraft Mechanics and Service Technicians	PT	7140	RPR-Aircraft Mechanics And Service Technicians	exact	same title
+Clinical Laboratory Technologists and Technicians	PT	3300	MED-Clinical Laboratory Technologists And Technicians	exact	same title
+Computer, Teller, and Office Machine Repairers	PT	7010	RPR-Computer, Automated Teller, And Office Machine Repairers	title	same occupation; the PUMS label spells out Automated Teller
+Data Entry Keyers	PT	5810	OFF-Data Entry Keyers	exact	same title
+Mathematical Science Occupations, All Other (inc. Data Scientists)	T1	1240	CMM-Other Mathematical Science Occupations	title	PUMS label Other Mathematical Science Occupations; the brief (Figure A3, note **) says the Census Bureau aggregated into this code
+Mathematicians	T1	1240	CMM-Other Mathematical Science Occupations	contained	brief, Figure A3 note **: counted in Mathematical science occupations, all other
+Network and Computer Systems Administrators	T1	1105	CMM-Network And Computer Systems Administrators	exact	same title
+Operations Research Analysts	T1	1220	CMM-Operations Research Analysts	exact	same title
+Software Developers	T1	1021	CMM-Software Developers	exact	same title
+Software Quality Assurance Analysts and Testers	T1	1022	CMM-Software Quality Assurance Analysts and Testers	exact	same title
+Statisticians	T1	1240	CMM-Other Mathematical Science Occupations	contained	brief, Figure A3 note **: counted in Mathematical science occupations, all other
+Aerospace Engineers	T2	1320	ENG-Aerospace Engineers	exact	same title
+Architectural and Engineering Managers	T2	0300	MGR-Architectural And Engineering Managers	exact	same title
+Astronomers and Physicists	T2	1700	SCI-Astronomers And Physicists	exact	same title
+Atmospheric and Space Scientists	T2	1710	SCI-Atmospheric And Space Scientists	exact	same title
+Bioengineers and Biomedical Engineers	T2	1340	ENG-Biomedical And Agricultural Engineers	contained	PUMS 2018 aggregates them with agricultural engineers (SOCP 1720XX, Biomedical And Agricultural Engineers)
+Biological Scientists	T2	1610	SCI-Biological Scientists	exact	same title
+Electrical and Electronic Engineering Technologists and Technicians	PT	1551	ENG-Electrical And Electronic Engineering Technologists And Technicians	exact	same title
+Electrical and Electronics Repairers, Industrial and Utility	PT	7100	RPR-Other Electrical And Electronic Equipment Mechanics, Installers, And Repairers	contained	SOC 49-2094 and 49-2095 have no code of their own in PUMS 2018; they fall in SOCP 49209X, Other Electrical And Electronic Equipment Mechanics, Installers, and Repairers
+Graphic Designers	PT	2634	ENT-Graphic Designers	exact	same title
+Legal Support Workers, All Other	PT	2180	LGL-Legal Support Workers, All Other	exact	same title
+Management Analysts	PT	0710	BUS-Management Analysts	exact	same title
+Medical and Health Services Managers	PT	0350	MGR-Medical And Health Services Managers	exact	same title
+Natural Sciences Managers	PT	0360	MGR-Natural Sciences Managers	exact	same title
+Other Engineering Technologists and Technicians, Except Drafters	PT	1555	ENG-Other Engineering Technologists And Technicians, Except Drafters	exact	same title
+Project Management Specialists	PT	0705	BUS-Project Management Specialists	exact	same title
+Statistical Assistants	PT	5920	OFF-Statistical Assistants	exact	same title
+Web and Digital Interface Designers	PT	1032	CMM-Web And Digital Interface Designers	exact	same title
+Business Operations Specialists, All Other	CT	0750	BUS-Business Operations Specialists, All Other	exact	same title
+Logisticians	CT	0700	BUS-Logisticians	exact	same title
+Computer Support Specialists	T2	1050	CMM-Computer Support Specialists	exact	same title
+Economists	T2	1800	SCI-Economists	exact	same title
+Electrical and Electronics Engineers	T2	1410	ENG-Electrical And Electronics Engineers	exact	same title
+Engineers, All Other	T2	1530	ENG-Other Engineers	contained	SOC 17-2199 falls in SOCP 1721YY, Other Engineers
+Geoscientists and Hydrologists, Except Geographers	T2	1750	SCI-Geoscientists And Hydrologists, Except Geographers	exact	same title
+Market Research Analysts and Marketing Specialists	CT	0735	BUS-Market Research Analysts And Marketing Specialists	exact	same title
+Marketing Managers	CT	0051	MGR-Marketing Managers	exact	same title
+Purchasing Agents, Except Wholesale, Retail, and Farm Products	CT	0530	BUS-Purchasing Agents, Except Wholesale, Retail, And Farm Products	exact	same title
+Purchasing Managers	CT	0150	MGR-Purchasing Managers	exact	same title
+Sales Engineers	CT	4930	SAL-Sales Engineers	exact	same title

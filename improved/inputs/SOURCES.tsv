@@ -1,0 +1,13 @@
+file	public_address	date	sha256
+raw/OCCP-2018-variable.json	https://api.census.gov/data/2018/acs/acs1/pums/variables/OCCP.json	2026-12-29	3421a3e96c51b0fe13772417612ee304bcc3615c0a4c7318ce9a01285c958932
+raw/ESR-2018-variable.json	https://api.census.gov/data/2018/acs/acs1/pums/variables/ESR.json	2026-12-29	a153044b632b5dfe8faf3f7fdda4eaf5f02c0474929b31b36307b681d3c2f579
+raw/PUMS_Data_Dictionary_2018.txt	https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2018.txt	2026-12-29	843a18e15b6cb7c7326261d478947a1415c4674c62419a8d01946a5a5df4d5fd
+occupations-as-printed.tsv	typed from Figure A3, brief pages 28-30 (inputs as printed)	2026-12-29	eabae43c4cee3f10a52ca69721488f88bf283616d7231a5884691685221499c0
+occupation-code-match.tsv	made by code/make_match.py	2026-12-29	365d0862e65af235b47471f99fcf67db54ce59ee50b4b6099c56d7dce4cc60c4
+(not copied) 2018-ACS-PUMS-and-2018-SIPP-Public-Use-Occupation-Code-List.xlsx	Census Bureau code list; copy on the project disk, study 44 materials-fetched/census-occupation-lists/	2026-12-29	20cc7112cf96c7a3648b579cc0b2af239bea1c9094885a0d986959888695fe0a
+raw/tab-w-ESR.json	https://api.census.gov/data/2018/acs/acs1/pums?tabulate=weight(PWGTP)&col+ESR&key=<free Census API key, not recorded>	2026-12-29	dd82c8133751b9bcf3e21390829833afd5cb846dd41da1f05d97714444dc56a6
+raw/tab-w-OCCP-employed.json	https://api.census.gov/data/2018/acs/acs1/pums?tabulate=weight(PWGTP)&row+OCCP&ESR=1,2,4,5&key=<free Census API key, not recorded>	2026-12-29	1c464c8cc21a7237e0fb4350b00ef7fa2b5eeb35d6ed2a0b6e6a73e18c621093
+raw/tab-w-OCCP-civilian.json	https://api.census.gov/data/2018/acs/acs1/pums?tabulate=weight(PWGTP)&row+OCCP&ESR=1,2&key=<free Census API key, not recorded>	2026-12-29	4d57ccb034263c60d729e7aaf464a5ef7a47e0153db3391bfc0a3ee51767b334
+raw/tab-w-OCCP-all.json	https://api.census.gov/data/2018/acs/acs1/pums?tabulate=weight(PWGTP)&row+OCCP&key=<free Census API key, not recorded>	2026-12-29	d910dd17b67cf229daa4fee6e9700d7d7b1857348fea533bfe759fc7b2609887
+raw/tab-n-OCCP-employed.json	https://api.census.gov/data/2018/acs/acs1/pums?tabulate&row+OCCP&ESR=1,2,4,5&key=<free Census API key, not recorded>	2026-12-29	d178f04f2fa609406ee7e6a6188f71c72fcdecd4860fcae3ba7c212b99a62972
+(not fetched) csv_pus.zip	https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_pus.zip (562224936 bytes); not needed, the API answers suffice	2026-12-29	
