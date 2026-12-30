@@ -5,8 +5,8 @@
 | Study | The U.S. AI Workforce: Understanding the Supply of AI Talent |
 | Authors | Diana Gehlhaus and Santiago Mutis, 2021 (Center for Security and Emerging Technology, issue brief) |
 | Version used | CSET Issue Brief, January 2021, https://doi.org/10.51593/20200068 (the PDF linked from the publication page, dated 14 January 2021; the file was last changed on 22 January 2021) |
-| Census score before | 3 of 7: the brief describes its method and lists its 54 occupations, but the authors published no code or data files |
-| Census score after | 6 of 7: the headline count is rebuilt from the public Census Bureau microdata and matches; mark "inputs as printed" (the list of occupations is typed from the brief) |
+| Census score before | 2 of 6: the brief describes its method and lists its 54 occupations, but the authors published no code or data files |
+| Census score after | 5 of 6: the headline count is rebuilt from the public Census Bureau microdata and matches; mark "inputs as printed" (the list of occupations is typed from the brief) |
 | Date | 29 December 2026 |
 | Done by | Claude Opus (build) and a second Claude Opus agent (second check), under the census project's improvement protocol |
 | Cost | 5.19 dollars at API list prices: 2.91 for the searches, the code and its checks and 2.28 for the second check and this repository |
